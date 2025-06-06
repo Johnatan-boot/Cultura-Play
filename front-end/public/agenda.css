@@ -1,0 +1,93 @@
+:root {
+  --primary: #522E2E;
+  --secondary: #FDE5C2;
+  --accent: #FFB347;
+  --text: #1E1E1E;
+  --bg: #FFF8F2;
+  --radius: 12px;
+  --font: 'Segoe UI', sans-serif;
+}
+
+.agenda-container {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin: 2rem auto;
+}
+
+.agenda-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.agenda-header button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background-color 0.3s ease;
+}
+
+.agenda-header button:hover {
+  background: var(--accent);
+  color: var(--text);
+}
+
+.agenda-header h2 {
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.agenda-calendar {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.agenda-calendar th, .agenda-calendar td {
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 0.75rem;
+  width: 14.28%;
+  user-select: none;
+}
+
+.agenda-calendar td {
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: background-color 0.2s ease;
+}
+
+.agenda-calendar td:hover,
+.agenda-calendar td:focus {
+  background-color: var(--secondary);
+  outline: none;
+}
+
+.event-list {
+  font-size: 1rem;
+}
+
+.event-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.event-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.event-list li:last-child {
+  border-bottom: none;
+}

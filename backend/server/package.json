@@ -1,0 +1,11 @@
+{
+  "name": "culturaplay",
+  "version": "1.0.0",
+  "type": "module",  
+  "dependencies": {
+    "express": "^4.17.1",
+    "cors": "^2.8.5",
+    "mongodb": "^5.0.0",
+    "dotenv": "^16.0.3"
+  }
+}

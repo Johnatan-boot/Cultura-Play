@@ -1,0 +1,158 @@
+import React, { Component } from 'react';
+
+export default class MainDashboard extends Component {
+  constructor(props) {
+    super(props);
+    this.state = {
+      eventosAtivos: 0,
+      participantes: 0,
+      receita: 0,
+      notificacoes: [
+        { id: 1, texto: "Novo evento criado" },
+        { id: 2, texto: "Participante confirmado" },
+        { id: 3, texto: "Receita atualizada" },
+      ],
+      sidebarOpen: true,
+      loading: true,
+    };
+    this.toggleSidebar = this.toggleSidebar.bind(this);
+    this.handleLogout = this.handleLogout.bind(this);
+  }
+
+  componentDidMount() {
+    setTimeout(() => {
+      this.setState({
+        eventosAtivos: 8,
+        participantes: 420,
+        receita: 12500,
+        loading: false,
+      }, () => {
+        this.animateCount('eventosAtivos', 8);
+        this.animateCount('participantes', 420);
+        this.animateCount('receita', 12500, true);
+      });
+    }, 2000);
+  }
+
+  toggleSidebar() {
+    this.setState(prev => ({ sidebarOpen: !prev.sidebarOpen }));
+  }
+
+  handleLogout() {
+    sessionStorage.clear();
+    localStorage.clear();
+    alert('Você saiu do sistema.');
+    window.location.href = 'index.html';
+  }
+
+  animateCount(id, finalValue, isCurrency = false) {
+    const el = document.getElementById(id);
+    if (!el) return;
+
+    let start = 0;
+    const duration = 1500;
+    const stepTime = 30;
+    const steps = duration / stepTime;
+    let currentStep = 0;
+    const increment = finalValue / steps;
+
+    const formatValue = (val) => {
+      return isCurrency
+        ? `R$ ${val.toFixed(2).replace('.', ',')}`
+        : Math.floor(val);
+    };
+
+    const counter = setInterval(() => {
+      currentStep++;
+      start += increment;
+
+      if (currentStep >= steps) {
+        clearInterval(counter);
+        el.textContent = isCurrency
+          ? `R$ ${finalValue.toFixed(2).replace('.', ',')}`
+          : finalValue;
+      } else {
+        el.textContent = formatValue(start);
+      }
+    }, stepTime);
+  }
+
+  render() {
+    const { sidebarOpen, loading } = this.state;
+
+    return React.createElement('div', {},
+      // Botão de toggle
+      React.createElement('button', {
+        className: 'toggle-sidebar-btn',
+        onClick: this.toggleSidebar,
+        'aria-label': 'Toggle sidebar'
+      }, '☰'),
+
+      // Container principal
+      React.createElement('section', { className: 'dashboard-container' },
+
+        // Sidebar
+        React.createElement('aside', {
+          className: 'sidebar',
+          style: { transform: sidebarOpen ? 'translateX(0)' : 'translateX(-100%)' }
+        }, [
+          React.createElement('h2', {}, 'CulturaPlay'),
+          React.createElement('nav', {},
+            React.createElement('ul', {}, [
+              React.createElement('li', {}, React.createElement('a', { href: '#', className: 'active' }, '🎤 Eventos')),
+              React.createElement('li', {}, React.createElement('a', { href: '#' }, '📅 Agenda')),
+              React.createElement('li', {}, React.createElement('a', { href: '#' }, '📈 Relatórios')),
+              React.createElement('li', {}, React.createElement('a', { href: '#' }, '⚙️ Configurações')),
+            ])
+          )
+        ]),
+
+        // Conteúdo principal
+        React.createElement('main', { className: 'dashboard-content' }, [
+
+          // Header
+          React.createElement('header', { className: 'dashboard-header' }, [
+            React.createElement('h1', {}, 'Painel do Produtor'),
+            React.createElement('div', { className: 'user-info' }, [
+              React.createElement('span', {}, 'Bem-vindo, Ana'),
+              React.createElement('img', {
+                src: `${location.origin}/assets/img/user-avatar.jpg`,
+                alt: 'Usuário Ana'
+              }),
+              React.createElement('notificacao-dropdown')
+            ])
+          ]),
+
+          // Cards
+          React.createElement('section', {
+            className: 'dashboard-widgets',
+            'aria-live': 'polite',
+            'aria-atomic': 'true'
+          }, [
+            this.createCard('eventosAtivos', '🎫 Eventos Ativos', loading),
+            this.createCard('participantes', '👥 Participantes', loading),
+            this.createCard('receita', '💰 Receita', loading)
+          ]),
+
+          // Footer
+          React.createElement('footer', { className: 'dashboard-footer' },
+            React.createElement('button', {
+              className: 'logout-btn',
+              onClick: this.handleLogout
+            }, 'Sair')
+          )
+        ])
+      )
+    );
+  }
+
+  createCard(id, label, loading) {
+    return React.createElement('div', { className: 'card', 'aria-label': label }, [
+      React.createElement('span', {}, label),
+      React.createElement('div', {
+        className: 'card-number',
+        id
+      }, loading ? React.createElement('span', { className: 'spinner' }) : '0')
+    ]);
+  }
+}

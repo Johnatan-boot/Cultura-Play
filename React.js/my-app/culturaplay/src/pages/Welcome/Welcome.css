@@ -1,0 +1,132 @@
+:root {
+  --primary: #522E2E;
+  --secondary: #FDE5C2;
+  --accent: #FFB347;
+  --text: #1E1E1E;
+  --bg: #FFF8F2;
+  --radius: 12px;
+  --font: 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+.welcome-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  padding: 2rem;
+  max-width: 960px;
+  margin: 2rem auto;
+  background-color: var(--secondary);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.6s ease-out;
+  text-align: center;
+}
+
+.welcome-title {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.welcome-subtitle {
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.welcome-text {
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+input {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 20px;
+  height: 30px;
+  width: 49%;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--accent);
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.img__container__form {
+  animation: fadeSlideIn 0.8s ease-in-out both;
+  max-width: 400px;
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 768px) {
+  .welcome-container {
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+    align-items: center;
+  }
+
+  form {
+    align-items: stretch;
+  }
+
+  .welcome-title {
+    font-size: 2rem;
+  }
+}

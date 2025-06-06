@@ -1,0 +1,133 @@
+ CulturaPlay é uma plataforma focada em tecnologia e cultura, com funcionalidades de:
+
+Streaming de mídia
+
+Gestão de conteúdo cultural
+
+Divulgação de eventos
+
+Interface amigável e responsiva
+
+🧱 Tecnologias Utilizadas
+Inicialmente:
+HTML5
+
+CSS3
+
+JavaScript Puro
+
+Padrões e Arquitetura:
+Web Components (componentização customizada)
+
+Design System
+
+Clean Code
+
+Responsividade e Acessibilidade
+
+Animações suaves
+
+🎨 Estilo Visual e Design
+Cores claras (modo claro) — não utilizar dark mode
+
+Paleta personalizada em style.css
+
+Hover com cor próxima ao marrom
+
+Botões com transições suaves
+
+Cards com animações visíveis e suaves
+
+Layout fluido e adaptado a dispositivos móveis (mobile-first)
+
+🧩 Componentes do Projeto
+1. Tela Inicial
+Destaques de eventos e conteúdos culturais
+
+Carrossel de banners ou destaques
+
+Botões de navegação animados
+
+Estilo padronizado (claro, com hover marrom)
+
+2. Dashboard
+Interface administrativa para gerenciar eventos e conteúdos
+
+Segue o mesmo estilo visual da Tela Inicial
+
+Painel de navegação lateral
+
+Painéis de resumo com estatísticas, cards e botões interativos
+
+3. Player de Streaming
+Área de exibição de vídeos (ex: peças teatrais, documentários)
+
+Controles de player customizados
+
+Compatível com Web Components
+
+Visual limpo e responsivo
+
+4. Página de Eventos
+Listagem de eventos culturais com filtros
+
+Cards animados com informações:
+
+Nome do evento
+
+Data e local
+
+Botão de detalhes
+
+Melhorias implementadas:
+
+Responsividade
+
+Posicionamento ideal dos elementos
+
+Animações suaves e bem posicionadas
+
+🔄 Evolução e Melhorias Recentes
+Adição de animações suaves nos cards da página de eventos
+
+Correção e ajuste do hover nos botões
+
+Responsividade aprimorada em todas as telas
+
+Estilo consistente entre Tela Inicial, Dashboard, Player e Eventos
+
+Aplicação de boas práticas de arquitetura e design system
+
+Uso de componentização com Web Components de forma modular
+
+Padronização visual com CSS centralizado em style.css
+
+📁 Estrutura de Arquivos (sugerida)
+plaintext
+Copiar
+Editar
+/culturaplay
+│
+├── index.html             ← Tela Inicial
+├── dashboard.html         ← Painel Administrativo
+├── eventos.html           ← Página de Eventos
+├── player.html            ← Player de Vídeo
+│
+├── /components            ← Web Components (JS/CSS/HTML)
+│   ├── header.js
+│   ├── event-card.js
+│   └── video-player.js
+│
+├── /css
+│   └── style.css          ← Paleta de cores, animações, temas
+│
+├── /js
+│   └── main.js            ← Scripts gerais
+│
+└── /assets
+    └── imagens, vídeos, ícones, etc.
+Se quiser, posso gerar o código completo atualizado de cada tela (index.html, eventos.html, etc.) ou montar o projeto em um único pacote estruturado para download.
+
+
+
+

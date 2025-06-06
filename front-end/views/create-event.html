@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CulturaPlay - Eventos</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+  <link rel="stylesheet" href="/public/eventos.css" />
+  <link rel="stylesheet" href="/public/create-event.css" />
+</head>
+<body>
+ <div class="event-form-container">
+  <h2>Criar Novo Evento</h2>
+  <form id="eventForm">
+    <label for="title">Título do Evento</label>
+    <input type="text" id="title" required />
+
+    <label for="description">Descrição</label>
+    <textarea id="description" rows="4" required></textarea>
+
+    <label for="date">Data e Hora</label>
+    <input type="datetime-local" id="date" required />
+
+    <label for="location">Local</label>
+    <input type="text" id="location" required />
+
+    <label for="image">Imagem de Capa</label>
+    <input type="file" id="image" accept="image/*" />
+
+    <button type="submit">Criar Evento</button>
+    <p id="message" class="hidden"></p>
+  </form>
+</div>
+
+<script type="module" src="/scripts/create-event.js"></script>
+</body>
+</html>

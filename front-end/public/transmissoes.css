@@ -1,0 +1,96 @@
+:root {
+  --primary: #522E2E;
+  --secondary: #FDE5C2;
+  --accent: #FFB347;
+  --text: #1E1E1E;
+  --bg: #FFF8F2;
+  --radius: 12px;
+  --font: 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 2rem;
+}
+
+.transmissoes-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.transmissoes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.transmissoes-header h1 {
+  font-size: 1.8rem;
+}
+
+.btn-nova-transmissao {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-nova-transmissao:hover {
+  background-color: #3e1f1f;
+}
+
+.lista-transmissao {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.card-transmissao {
+  background-color: var(--secondary);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card-transmissao h2 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.status-ativa {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status-programada {
+  color: #f9a825;
+  font-weight: bold;
+}
+
+.acoes-transmissao {
+  margin-top: 1rem;
+}
+
+.acoes-transmissao button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-right: 0.5rem;
+  transition: background-color 0.3s ease;
+}
+
+.acoes-transmissao button:hover {
+  background-color: #3e1f1f;
+}
