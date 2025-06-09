@@ -3,6 +3,8 @@
 **CulturaPlay** é uma plataforma web interativa voltada à gestão e transmissão de eventos culturais, desenvolvida como parte do **Desafio Angular Itaú** e do projeto universitário **Projeto de Extensão I - Engenharia de Software - SENAI Tatuapé**.
 
 Este projeto aplica na prática os pilares fundamentais da engenharia de software moderna: **componentização**, **design system**, **integração via API** e **experiência do usuário responsiva**, com foco especial na utilização do **framework Angular**.
+![Captura de tela 2025-06-09 140842](https://github.com/user-attachments/assets/824232a1-83b9-4cd8-ad28-0f361a3812cf)
+
 
 ---
 
@@ -65,7 +67,6 @@ culturaplay/
 
 
 
-![Captura de tela 2025-06-09 140842](https://github.com/user-attachments/assets/824232a1-83b9-4cd8-ad28-0f361a3812cf)
 
 
 
