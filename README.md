@@ -53,3 +53,29 @@ culturaplay/
 ├── angular.json
 ├── package.json
 ├── README.md
+
+
+
+
+
+
+
+
+
+
+
+
+![Captura de tela 2025-06-09 140842](https://github.com/user-attachments/assets/824232a1-83b9-4cd8-ad28-0f361a3812cf)
+
+
+
+
+
+
+
+
+
+
+
+
+
