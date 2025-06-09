@@ -4,9 +4,12 @@
 
 Este projeto aplica na prática os pilares fundamentais da engenharia de software moderna: **componentização**, **design system**, **integração via API** e **experiência do usuário responsiva**, com foco especial na utilização do **framework Angular**.
 ![Captura de tela 2025-06-09 140842](https://github.com/user-attachments/assets/824232a1-83b9-4cd8-ad28-0f361a3812cf)
-
+![Captura de tela 2025-06-09 141030](https://github.com/user-attachments/assets/257dc56b-7632-428a-bd2d-447b2142774c)
+![Captura de tela 2025-06-09 141011](https://github.com/user-attachments/assets/9c898a62-5cb3-46e8-b4bc-0930bad7e19d)
+![Captura de tela 2025-06-09 140930](https://github.com/user-attachments/assets/fc5e38fb-da34-4712-89df-09321bab6d4e)
 
 ---
+
 
 ## 🚀 Tecnologias Utilizadas
 
